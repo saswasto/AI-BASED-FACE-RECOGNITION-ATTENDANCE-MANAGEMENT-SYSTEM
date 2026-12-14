@@ -18,7 +18,7 @@ The system captures facial images through a webcam, detects and recognizes regis
 - **CSV Export:** Exports attendance records into CSV format.
 - **Real-Time Recognition:** Performs face recognition through a webcam.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -29,7 +29,7 @@ The system captures facial images through a webcam, detects and recognizes regis
 | CSV | Attendance data export |
 | LBPH | Face recognition algorithm |
 
-## ⚙️ How It Works
+## How It Works
 
 1. **Face Registration:** Captures and stores facial images of users.
 2. **Dataset Preparation:** Processes registered face images for training.
